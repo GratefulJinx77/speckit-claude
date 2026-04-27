@@ -1,0 +1,26 @@
+{
+  "description": "Spec-kit stage tracking hooks for Claude Code",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/speckit-prompt-tracker.sh\""
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/speckit-stage-tracker.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

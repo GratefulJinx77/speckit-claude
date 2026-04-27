@@ -1,0 +1,10 @@
+{
+  "name": "speckit-claude",
+  "version": "1.0.0",
+  "description": "Spec-kit workflow agent, stage-tracking hooks, and pipeline commands for Claude Code. Covers the full speckit pipeline: claim → clarify → checklist → plan → tasks → analyze → implement → deploy.",
+  "author": {
+    "name": "GratefulJinx77"
+  },
+  "repository": "https://github.com/GratefulJinx77/speckit-claude",
+  "keywords": ["speckit", "spec-driven-development", "workflow", "claude-code"]
+}
