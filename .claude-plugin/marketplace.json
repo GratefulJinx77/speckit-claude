@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "speckit-claude",
+  "description": "Spec-kit workflow agent, stage-tracking hooks, and full pipeline skills for Claude Code",
+  "owner": {
+    "name": "GratefulJinx77"
+  },
+  "plugins": [
+    {
+      "name": "speckit-claude",
+      "description": "Spec-kit workflow agent, stage-tracking hooks, and pipeline commands for Claude Code. Covers the full speckit pipeline: claim → clarify → checklist → plan → tasks → analyze → implement → deploy.",
+      "category": "development",
+      "source": "./",
+      "homepage": "https://github.com/GratefulJinx77/speckit-claude"
+    }
+  ]
+}
